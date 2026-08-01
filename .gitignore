@@ -25,6 +25,7 @@ bin/
 # IDE - VS Code
 .vscode/
 
+# MuleSoft Anypoint Studio
 .mule/
 *.studio
 
