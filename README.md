@@ -1,8 +1,8 @@
 # MuleSoft CI/CD — On-Premise Deployment
 
-[![DEV Deploy](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/dev-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/dev-deploy.yml)
-[![TEST Deploy](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/test-deploy.yml)
-[![PROD Deploy](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/prod-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd-onprem/actions/workflows/prod-deploy.yml)
+[![DEV Deploy](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/dev-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/dev-deploy.yml)
+[![TEST Deploy](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/test-deploy.yml)
+[![PROD Deploy](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/prod-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd-onprem/actions/workflows/prod-deploy.yml)
 
 GitHub Actions CI/CD pipeline for deploying MuleSoft applications to on-premise Mule Runtime servers via Anypoint Runtime Manager (ARM). Supports automated deployment to DEV, TEST, and PROD using Connected App authentication.
 
